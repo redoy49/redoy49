@@ -47,7 +47,7 @@ I'm a Full-Stack Web Developer with a BBA background. I build fast, reliable web
 
 ### 📊 GitHub Stats
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=redoy49&show_icons=true&include_all_commits=true&theme=vue&hide_border=true" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redoy49&layout=compact&theme=vue&hide_border=true" /> |
+| <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=redoy49&theme=vue" /> | <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=redoy49&theme=vue" /> |
 | ------------- | ------------- |
 
 ---
