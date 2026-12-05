@@ -1,4 +1,4 @@
-<img src="./banner.jpg" alt="Mohin Ridoy — Full-Stack Web Developer" />
+<img src="./banner.png" alt="Mohin Ridoy — Full-Stack Web Developer" />
 
 <h1 align="center">Hi 👋, I'm Mohin Ridoy</h1>
 <h3 align="center">Full-Stack Web Developer from Narsingdi, Dhaka, Bangladesh</h3>
