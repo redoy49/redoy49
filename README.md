@@ -1,8 +1,5 @@
 <img src="./banner.png" alt="Mohin Ridoy — Full-Stack Web Developer" />
 
-<h1 align="center">Hi 👋, I'm Mohin Ridoy</h1>
-<h3 align="center">Full-Stack Web Developer from Narsingdi, Dhaka, Bangladesh</h3>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=redoy49&label=Profile%20views&color=0e75b6&style=flat" alt="redoy49" />
 </p>
@@ -11,7 +8,7 @@
 
 ### 🧑‍💻 About Me
 
-I'm a Full-Stack Web Developer with a BBA background. I build fast, reliable web apps and AI automation workflows using Next.js, TypeScript, React, Node.js, PostgreSQL, Drizzle ORM, and MongoDB, with a focus on clean architecture, smooth UI/UX, and secure authentication.
+I'm a Full-Stack Web Developer from Narsingdi, Dhaka, Bangladesh with a BBA background. I build fast, reliable web apps and AI automation workflows using Next.js, TypeScript, React, Node.js, PostgreSQL, Drizzle ORM, and MongoDB, with a focus on clean architecture, smooth UI/UX, and secure authentication.
 
 #### 🔭 Current Focus
 - 🛠️ Building full-stack apps with **Next.js**, **TypeScript**, **React**, and **Node.js**
